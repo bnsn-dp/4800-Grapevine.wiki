@@ -1,1 +1,1 @@
-Welcome to the 4800-Grapevine wiki!
+Grapevine is a media-sharing social media platform based on features derived from Instagram and Reddit. It is written with React and Django on a MySQL Database hosted on AWS.
