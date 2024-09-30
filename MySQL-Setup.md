@@ -10,5 +10,5 @@ To Connect MySQL Workbench to AWS:
 3. Select gvdb
 4. Select Connectivity & Security tab
 5. Copy endpoint and port
-6. Enter info into MySQL WOrkbench
+6. Enter info into MySQL Workbench
 7. Username: admin; Password: Halogen2151!
